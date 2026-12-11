@@ -40,4 +40,4 @@ pytest -v test_projekat.py --html=report.html --self-contained-html
 U folderu [`docs/`](docs/) nalaze se seminarski rad i prijava projekta.
 
 ## Autor
-Saša Stojković 247/25
+Saša Stojković 
